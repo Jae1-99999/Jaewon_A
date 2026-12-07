@@ -1,0 +1,7 @@
+# 헬퍼 및 10_테스트중은 업로드 제외
+helper/        
+10_테스트중
+echo *.csv>> .gitignore
+ponytail-main/
+# Mac OS용 설정 파일 업로드 제외
+.DS_Store
